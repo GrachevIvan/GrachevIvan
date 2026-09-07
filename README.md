@@ -40,7 +40,7 @@
 
 - **Telegram:** [@grraachev](https://t.me/grraachev)
 - **Email:** grraachev@yandex.ru
-- **Портфолио:** [set.ki/RraQhUP](https://set.ki/RraQhUP)
+- **Нетворкинг:** [set.ki/RraQhUP](https://set.ki/RraQhUP)
 
 ---
 
