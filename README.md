@@ -44,10 +44,4 @@
 
 ---
 
-## 📈 Статистика GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ваш_логин&show_icons=true&theme=default)
-
----
-
 *Открыт к сотрудничеству и новым проектам. Давайте делать данные полезными!*
