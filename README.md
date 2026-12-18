@@ -48,7 +48,6 @@
 
 - **Telegram:** [@grraachev](https://t.me/grraachev)
 - **Email:** grraachev@yandex.ru
-- **Нетворкинг:** [set.ki/RraQhUP](https://set.ki/RraQhUP)
 
 ---
 
